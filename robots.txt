@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://packdesignposts.com.br/sitemap.xml
