@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pacote de 10 posts personalizados — Pack Design</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#1A1A1A}a:hover{color:#000000}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+@keyframes slideIn{from{opacity:0;transform:translateX(-80px)}to{opacity:1;transform:none}}
+@keyframes slideInSoft{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+@keyframes navIn{from{opacity:0;transform:translateY(-24px)}to{opacity:1;transform:none}}
+@keyframes marq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes spark{0%,100%{transform:scale(1) rotate(0deg);opacity:1}50%{transform:scale(.7) rotate(90deg);opacity:.75}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.navin{animation:navIn .8s cubic-bezier(.2,.8,.2,1) both}
+.hl>*{animation:slideIn .9s cubic-bezier(.2,.8,.2,1) both}
+.hl>*:nth-child(1){animation-delay:.15s}.hl>*:nth-child(2){animation-delay:.28s}.hl>*:nth-child(3){animation-delay:.41s}.hl>*:nth-child(4){animation-delay:.54s}.hl>*:nth-child(5){animation-delay:.67s}.hl>*:nth-child(6){animation-delay:.8s}
+.hero-vis{animation:slideIn 1.1s .35s cubic-bezier(.2,.8,.2,1) both,floatY 6s 1.6s ease-in-out infinite}
+.trust>*{animation:slideInSoft .7s cubic-bezier(.2,.8,.2,1) both}
+.trust>*:nth-child(1){animation-delay:.9s}.trust>*:nth-child(2){animation-delay:1s}.trust>*:nth-child(3){animation-delay:1.1s}.trust>*:nth-child(4){animation-delay:1.2s}.trust>*:nth-child(5){animation-delay:1.3s}.trust>*:nth-child(6){animation-delay:1.4s}
+.marq{animation:marq 32s linear infinite}
+.spark{animation:spark 3.2s ease-in-out infinite}
+.pulse{animation:pulse 7s ease-in-out infinite}
+@keyframes breath{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.breath{animation:breath 3.5s ease-in-out infinite}
+.rv{opacity:0;transform:translateX(-90px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),translate .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.rv.on{opacity:1;transform:none}
+.rv:nth-child(2){transition-delay:.1s,.1s,0s,0s}
+.rv:nth-child(3){transition-delay:.2s,.2s,0s,0s}
+.rv:nth-child(4){transition-delay:.3s,.3s,0s,0s}
+.rv:nth-child(5){transition-delay:.4s,.4s,0s,0s}
+.rv:nth-child(6){transition-delay:.5s,.5s,0s,0s}
+.card{transition:translate .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.card:hover{translate:0 -8px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.btn{transition:translate .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .25s}
+.btn:hover{translate:0 -3px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.btn:active{translate:0 0}
+@media (max-width:720px){
+section.sec{padding:72px 18px!important}
+section.hero{padding:20px 18px 64px!important}
+.navlink{display:none!important}
+.herobody{margin-top:36px!important;gap:40px!important}
+.trust{margin-top:40px!important}
+[style*="14px 14px 0"]{box-shadow:7px 7px 0 #1A1A1A!important}
+form{padding:22px!important}
+.marq span{font-size:18px!important}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}.rv .num,.rv .sweep,.rv .check-li{opacity:1!important;transform:none!important;clip-path:none!important}.progress{display:none!important}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.mbar{display:none}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@keyframes swing{0%,100%{rotate:0deg}50%{rotate:2.5deg}}
+@keyframes shine{0%{transform:translateX(-120%) skewX(-20deg)}60%,100%{transform:translateX(320%) skewX(-20deg)}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(242,107,29,.65)}70%{box-shadow:0 0 0 18px rgba(242,107,29,0)}100%{box-shadow:0 0 0 0 rgba(242,107,29,0)}}
+@keyframes ringDark{0%{box-shadow:0 0 0 0 rgba(26,26,26,.55)}70%{box-shadow:0 0 0 18px rgba(26,26,26,0)}100%{box-shadow:0 0 0 0 rgba(26,26,26,0)}}
+@keyframes pop{0%{transform:scale(0) rotate(-20deg)}70%{transform:scale(1.18) rotate(4deg)}100%{transform:scale(1) rotate(0)}}
+@keyframes wiggle{0%,100%{rotate:0deg}25%{rotate:-12deg}75%{rotate:12deg}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes barUp{from{transform:translateY(110%)}to{transform:none}}
+@keyframes spin{to{rotate:360deg}}
+@keyframes sweepIn{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.stack img:nth-of-type(1){animation:bob 5s ease-in-out infinite,swing 6s ease-in-out infinite}
+.stack img:nth-of-type(2){animation:bob 5.6s .8s ease-in-out infinite,swing 6.4s .4s ease-in-out infinite reverse}
+.stack img:nth-of-type(3){animation:bob 4.6s .3s ease-in-out infinite}
+.shine{position:relative;overflow:hidden}
+.shine::after{content:"";position:absolute;top:0;bottom:0;left:0;width:35%;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.55),rgba(255,255,255,0));animation:shine 3.4s ease-in-out infinite;pointer-events:none}
+.ring{animation:ring 2.2s ease-out infinite}
+.ring-dark{animation:ringDark 2.2s ease-out infinite}
+.num{display:inline-flex}
+.rv .num{transform:scale(0)}
+.rv.on .num{animation:pop .7s .35s cubic-bezier(.2,.8,.2,1) both}
+.card:hover .ico{animation:wiggle .5s ease-in-out}
+.zoom{overflow:hidden}
+.zoom img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.zoom:hover img{transform:scale(1.07)}
+.faq{transition:translate .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.faq:hover{translate:10px 0;box-shadow:-8px 0 0 #F26B1D}
+.sweep{display:inline-block}
+.rv .sweep{clip-path:inset(0 100% 0 0)}
+.rv.on .sweep{animation:sweepIn .8s .45s cubic-bezier(.2,.8,.2,1) both}
+.progress{position:fixed;left:0;top:0;height:5px;width:100%;background:#1A1A1A;transform-origin:left;transform:scaleX(0);z-index:60;display:none}
+@supports (animation-timeline: scroll()){.progress{display:block;animation:grow linear both;animation-timeline:scroll(root)}}
+.mbar{animation:barUp .6s 1.2s cubic-bezier(.2,.8,.2,1) both}
+.spin{animation:spin 14s linear infinite}
+.deco{position:absolute;pointer-events:none}
+.check-li{transition:translate .3s}
+.rv.on .check-li{animation:slideInSoft .6s cubic-bezier(.2,.8,.2,1) both}
+.rv.on .check-li:nth-child(2){animation-delay:.1s}.rv.on .check-li:nth-child(3){animation-delay:.2s}.rv.on .check-li:nth-child(4){animation-delay:.3s}.rv.on .check-li:nth-child(5){animation-delay:.4s}.rv.on .check-li:nth-child(6){animation-delay:.5s}
+.rv .check-li{opacity:0}
+.rv.on .check-li{opacity:1}
+.h1big{display:inline-block;animation:slideIn .9s .25s cubic-bezier(.2,.8,.2,1) both}
+
+.stack img{position:absolute;display:block;aspect-ratio:3/4;object-fit:cover;border:6px solid #1A1A1A;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+@media (max-width:720px){
+.mbar{display:flex!important}
+footer{padding-bottom:110px!important}
+.offer-price{font-size:clamp(46px,14vw,64px)!important}
+.hero-price{flex-wrap:wrap;gap:6px 14px!important;padding:12px 16px!important;box-shadow:6px 6px 0 #1A1A1A!important}
+.hero-price-val{font-size:clamp(38px,11vw,48px)!important}
+.btn{padding:15px 20px!important;font-size:16px!important;text-align:center}
+.cta-row{flex-direction:column;align-items:stretch}
+.cta-row .btn{width:100%}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.gal figure{padding:5px!important}
+.hero-badge{font-size:16px!important;padding:9px 12px!important}
+.hero-sub{font-size:26px!important}
+.herobody{margin-top:28px!important}
+.stack{width:100%!important}
+.stack img{border-width:4px!important}
+.stack-label{font-size:15px!important;padding:9px 14px!important}
+.offer-body{padding:26px 18px 28px!important}
+.navcta{padding:11px 16px!important;font-size:14px!important}
+.logo-big{font-size:38px!important}
+.logo-small{font-size:20px!important}
+.deco{display:none}
+.trust span{font-size:13px!important;padding:8px 11px!important}
+.mbar a{flex:none}
+}</style>
+<meta name="description" content="Pack Design: 10 posts personalizados para o seu Instagram por R$ 349,90 ou 30 posts por R$ 399,90.">
+</head>
+<body>
+
+
+<div aria-hidden="true" class="progress"></div>
+<div style="width: 100%; font-family: 'Montserrat', 'Helvetica Neue', sans-serif; color: #1A1A1A; background: #FFFFFF; overflow: hidden">
+
+  <!-- HERO -->
+  <section class="hero" style="position: relative; background: #F26B1D; overflow: hidden; padding: 28px 24px 96px">
+    <div aria-hidden="true" class="pulse" style="position: absolute; right: -120px; top: -120px; width: 460px; height: 460px; border-radius: 50%; border: 70px solid rgba(255,255,255,0.10)"></div>
+    <div style="position: relative; max-width: 1200px; margin: 0 auto">
+      <nav class="navin" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+        <a href="#oferta" style="text-decoration: none; display: flex; flex-direction: column; gap: 2px">
+          <span class="logo-small" style="font-size: 24px; font-weight: 900; letter-spacing: 0.06em; color: #1A1A1A">Pack</span>
+          <span class="logo-big" style="font-size: 48px; font-weight: 800; letter-spacing: -0.02em; line-height: 0.95; color: #FFFFFF">Design</span>
+          <span style="background: #1A1A1A; color: #FFFFFF; font-size: 15px; font-weight: 600; padding: 5px 10px; align-self: flex-start">posts para Instagram</span>
+        </a>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
+          <a href="#exemplos" class="navlink" style="color: #1A1A1A; font-weight: 600; font-size: 15px; text-decoration: none">Exemplos</a>
+          <a href="#incluso" class="navlink" style="color: #1A1A1A; font-weight: 600; font-size: 15px; text-decoration: none">O que vem</a>
+          <a href="#oferta" class="btn navcta" style="background: #1A1A1A; color: #FFFFFF; font-weight: 800; font-size: 15px; text-decoration: none; padding: 14px 22px; border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center">Quero o pacote</a>
+        </div>
+      </nav>
+
+      <div class="herobody" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px; margin-top: 64px">
+        <div class="hl" style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+          <span class="hero-badge" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; background: #1A1A1A; color: #FFFFFF; font-size: 20px; font-weight: 800; padding: 11px 16px; text-transform: uppercase; letter-spacing: 0.03em"><svg aria-hidden="true" class="spark" width="18" height="18" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg> Super promoção · até 12/12/2026</span>
+          <h1 style="margin: 0; color: #FFFFFF; line-height: 0.92; letter-spacing: -0.03em">
+            <span style="display: block; font-size: clamp(64px, 9vw, 128px); font-weight: 900">10 posts</span>
+            <span class="hero-sub" style="display: block; font-size: clamp(30px, 3.6vw, 48px); font-weight: 800; margin-top: 8px">personalizados pra sua marca</span>
+          </h1>
+          <div class="shine hero-price" style="align-self: flex-start; display: flex; align-items: center; gap: 16px; background: #FFFFFF; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; padding: 14px 22px">
+            <span style="display: flex; flex-direction: column; font-size: 16px; font-weight: 700; line-height: 1.15">por apenas<span style="font-size: 14px; font-weight: 600; color: #3A3A3A">pacote completo</span></span>
+            <span class="hero-price-val" style="font-size: clamp(44px, 5vw, 60px); font-weight: 900; letter-spacing: -0.03em; line-height: 1">R$ 349,90</span>
+          </div>
+          <a href="#oferta" style="align-self: flex-start; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px; background: #FFFFFF; color: #1A1A1A; text-decoration: none; border: 3px solid #1A1A1A; padding: 10px 16px; font-size: 18px; font-weight: 700; min-height: 44px">Fechando 3 pacotes: <strong style="font-weight: 900">30 posts por R$ 399,90</strong></a>
+          <span style="align-self: flex-start; font-size: 15px; font-weight: 700; color: #1A1A1A">Promoção válida até 12 de dezembro de 2026</span>
+          <div style="align-self: flex-start; display: flex; flex-wrap: wrap; gap: 10px"><span style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; color: #1A1A1A; border: 2px solid #1A1A1A; padding: 8px 12px; font-size: 15px; font-weight: 800"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"></path></svg>Pix à vista</span><span style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; color: #1A1A1A; border: 2px solid #1A1A1A; padding: 8px 12px; font-size: 15px; font-weight: 800"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M6 15h4"></path></svg>Cartão parcelado</span></div>
+          <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; background: #1A1A1A; color: #FFFFFF; font-size: 20px; font-weight: 700; padding: 10px 16px">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            Entrega em até 2 dias
+          </span>
+          <div class="cta-row" style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 4px">
+            <a href="#oferta" class="btn ring" style="background: #1A1A1A; color: #FFFFFF; text-decoration: none; font-weight: 900; font-size: 18px; padding: 17px 30px; border-radius: 999px; min-height: 56px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 3px solid #1A1A1A"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Quero meu pacote<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+            <a href="#exemplos" class="btn" style="background: transparent; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 28px; border-radius: 999px; border: 2px solid #FFFFFF; min-height: 56px; display: inline-flex; align-items: center">Ver exemplos</a>
+          </div>
+        </div>
+
+        <div aria-hidden="true" class="hero-vis" style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center">
+          <div class="stack" style="position: relative; width: min(480px, 100%); aspect-ratio: 1 / 1.05">
+            <svg aria-hidden="true" class="spark" style="position: absolute; left: -6px; top: -10px; z-index: 4" width="50" height="50" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#FFFFFF"></path></svg>
+            <img src="img/post-8.webp" alt="" style="left: 0; top: 14%; width: 50%; transform: rotate(-9deg)">
+            <img src="img/post-2.webp" alt="" style="right: 0; top: 14%; width: 50%; transform: rotate(9deg)">
+            <img src="img/post-4.webp" alt="" style="left: 21%; top: 0; width: 58%; z-index: 2">
+            <span class="stack-label" style="position: absolute; left: 50%; bottom: 0; transform: translateX(-50%) rotate(-3deg); z-index: 3; background: #1A1A1A; color: #FFFFFF; font-size: 18px; font-weight: 800; padding: 12px 18px; white-space: nowrap">x10 posts pra sua marca</span>
+            <svg aria-hidden="true" class="spark" style="position: absolute; right: 2%; bottom: 8%; z-index: 4" width="34" height="34" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#1A1A1A"></path></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 64px">
+        <span style="background: #FFFFFF; color: #1A1A1A; font-weight: 700; font-size: 15px; padding: 10px 14px">10 posts exclusivos</span>
+        <span style="background: #FFFFFF; color: #1A1A1A; font-weight: 700; font-size: 15px; padding: 10px 14px">Identidade da sua marca</span>
+        <span style="background: #FFFFFF; color: #1A1A1A; font-weight: 700; font-size: 15px; padding: 10px 14px">Formato 1080 × 1440</span>
+        <span style="background: #FFFFFF; color: #1A1A1A; font-weight: 700; font-size: 15px; padding: 10px 14px">Prontos pra postar</span>
+        <span style="background: #1A1A1A; color: #FFFFFF; font-weight: 700; font-size: 15px; padding: 10px 14px">Entrega em até 2 dias</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGRAS DA COMPRA -->
+  <section id="regras" class="sec" style="position: relative; background: #1A1A1A; padding: 110px 24px; overflow: hidden">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+      <span class="rv" style="align-self: flex-start; background: #F26B1D; color: #1A1A1A; font-size: 22px; font-weight: 800; padding: 8px 16px; text-transform: uppercase">Antes de comprar, leia</span>
+      <h2 class="rv" style="margin: 0; font-size: clamp(42px, 5.6vw, 72px); font-weight: 900; letter-spacing: -0.03em; line-height: 1; color: #FFFFFF">como funciona a compra</h2>
+      <div class="rv" style="display: flex; align-items: flex-start; gap: 14px; background: #F26B1D; color: #1A1A1A; padding: 20px 22px; margin-top: 6px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 3L2 20h20L12 3z"></path><path d="M12 10v4M12 17v.01"></path></svg><p style="margin: 0; font-size: 18px; line-height: 1.5; font-weight: 700"><strong style="font-weight: 900">Após o pagamento não há devolução.</strong> Por segurança, todo atendimento é feito somente pelo WhatsApp oficial (41) 99777-8452. Tire suas dúvidas antes de comprar e pague apenas pelos botões de compra desta página.</p></div>
+      <p class="rv" style="margin: 0; max-width: 640px; font-size: 17px; line-height: 1.55; color: #E6E6E6">Regras simples para que o seu pacote saia do jeito certo, no prazo, e sem surpresas para nenhum dos lados.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 16px; margin-top: 24px">
+        <div class="rv" style="background: #262626; border: 2px solid #3A3A3A; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 40px; flex: none; background: #F26B1D; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900">1</span><h3 style="margin: 0; font-size: 21px; font-weight: 900; color: #FFFFFF; letter-spacing: -0.01em">Os posts desta página são exemplos</h3></div>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E6E6E6">As artes que aparecem aqui fazem parte do meu portfólio e mostram o nível do trabalho. Os seus posts são criados do zero, exclusivos para a sua marca, com o seu logotipo, as suas cores e as suas informações.</p>
+        </div>
+        <div class="rv" style="background: #262626; border: 2px solid #3A3A3A; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 40px; flex: none; background: #F26B1D; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900">2</span><h3 style="margin: 0; font-size: 21px; font-weight: 900; color: #FFFFFF; letter-spacing: -0.01em">Compre só quando estiver decidido(a)</h3></div>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E6E6E6">Antes de pagar, tire todas as suas dúvidas sobre o pacote, o prazo, os formatos e o resultado. Ficou alguma dúvida? Me chama no WhatsApp <strong style="color: #FFFFFF">antes</strong> de comprar, que eu te explico tudo.</p>
+        </div>
+        <div class="rv" style="background: #262626; border: 2px solid #3A3A3A; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 40px; flex: none; background: #F26B1D; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900">3</span><h3 style="margin: 0; font-size: 21px; font-weight: 900; color: #FFFFFF; letter-spacing: -0.01em">Depois de pagar, envie pelo WhatsApp</h3></div>
+          <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px"><li style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5; color: #E6E6E6"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #F26B1D"></span><span>O <strong style="color: #FFFFFF">comprovante de pagamento</strong></span></li><li style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5; color: #E6E6E6"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #F26B1D"></span><span>O <strong style="color: #FFFFFF">logotipo</strong> da empresa (PNG ou vetor) ou o <strong style="color: #FFFFFF">manual da marca</strong></span></li><li style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5; color: #E6E6E6"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #F26B1D"></span><span>Cores e fontes da marca, se tiver</span></li><li style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5; color: #E6E6E6"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #F26B1D"></span><span><strong style="color: #FFFFFF">Que tipo de posts deseja</strong>: produtos, promoções, datas comemorativas, dicas, institucional</span></li><li style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5; color: #E6E6E6"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #F26B1D"></span><span>Textos, preços, fotos e contatos que devem aparecer nos posts</span></li><li style="display: flex; gap: 10px; font-size: 15px; line-height: 1.5; color: #E6E6E6"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #F26B1D"></span><span>O @ do seu Instagram</span></li></ul>
+        </div>
+        <div class="rv" style="background: #262626; border: 2px solid #3A3A3A; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 40px; flex: none; background: #F26B1D; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900">4</span><h3 style="margin: 0; font-size: 21px; font-weight: 900; color: #FFFFFF; letter-spacing: -0.01em">Prazo de entrega</h3></div>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E6E6E6">Os 2 dias de entrega começam a contar quando eu recebo o briefing completo (todos os itens do passo 3). Se faltar alguma informação, o prazo começa quando ela chegar.</p>
+        </div>
+        <div class="rv" style="background: #262626; border: 2px solid #3A3A3A; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 40px; flex: none; background: #F26B1D; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900">5</span><h3 style="margin: 0; font-size: 21px; font-weight: 900; color: #FFFFFF; letter-spacing: -0.01em">Correções</h3></div>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E6E6E6">Cada pacote tem direito a até 5 correções: ajustes de texto, cor, imagem, tamanho e posição dos elementos. Trocar o tema ou pedir um post totalmente diferente conta como um post novo. Dica: envie todos os ajustes juntos numa mensagem só.</p>
+        </div>
+        <div class="rv" style="background: #262626; border: 2px solid #3A3A3A; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 40px; flex: none; background: #F26B1D; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900">6</span><h3 style="margin: 0; font-size: 21px; font-weight: 900; color: #FFFFFF; letter-spacing: -0.01em">Entrega dos arquivos</h3></div>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E6E6E6">Os posts são entregues como imagens em alta qualidade, no formato do feed (1080 × 1440), prontos para postar. Você recebe os arquivos <strong style="color: #FFFFFF">por e-mail, WhatsApp ou link no Google Drive</strong>.</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E6E6E6"><strong style="color: #FFFFFF">Versão editável no Canva:</strong> não está inclusa e é cobrada à parte. Para abrir e editar, é necessário ter uma conta <strong style="color: #FFFFFF">Canva Pro</strong>, por causa das fontes e dos itens premium do próprio Canva. Informe-se corretamente antes de pedir.</p>
+        </div>
+        <div class="rv" style="background: #262626; border: 2px solid #3A3A3A; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 40px; flex: none; background: #F26B1D; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900">7</span><h3 style="margin: 0; font-size: 21px; font-weight: 900; color: #FFFFFF; letter-spacing: -0.01em">Sem devolução após a compra</h3></div>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E6E6E6">Este é um serviço digital e personalizado, criado do zero e sob medida para a sua marca. Por isso, depois que o pagamento é feito e a criação começa, <strong style="color: #FFFFFF">não há devolução do valor</strong>. Tire todas as suas dúvidas no WhatsApp <strong style="color: #FFFFFF">antes</strong> de comprar e só feche o pacote quando estiver decidido(a). Ao concluir o pagamento, você declara que leu e concorda com estas regras.</p>
+        </div>
+        <div class="rv" style="background: #262626; border: 2px solid #3A3A3A; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 40px; flex: none; background: #F26B1D; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900">8</span><h3 style="margin: 0; font-size: 21px; font-weight: 900; color: #FFFFFF; letter-spacing: -0.01em">Validade da promoção</h3></div>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E6E6E6">Os valores promocionais (R$ 349,90 o pacote de 10 posts e R$ 399,90 o combo de 30 posts) valem para pagamentos feitos até 12 de dezembro de 2026. Pagamento por Pix à vista ou cartão de crédito parcelado.</p>
+        </div>
+      </div>
+      <div class="rv" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 40px">
+        <a href="https://wa.me/5541997778452?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20antes%20de%20comprar%20o%20pacote%20de%20posts%3A" class="btn" style="background: transparent; color: #FFFFFF; text-decoration: none; font-weight: 900; font-size: 17px; padding: 16px 26px; border-radius: 999px; min-height: 56px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 3px solid #FFFFFF"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Tirar dúvidas antes de comprar</a>
+        <a href="https://wa.me/5541997778452?text=Ol%C3%A1%21%20J%C3%A1%20fiz%20o%20pagamento%20do%20pacote.%20Segue%20o%20comprovante%2C%20o%20logotipo%20%28ou%20manual%20da%20marca%29%20e%20o%20tipo%20de%20posts%20que%20desejo%3A" class="btn" style="background: #F26B1D; color: #1A1A1A; text-decoration: none; font-weight: 900; font-size: 17px; padding: 16px 26px; border-radius: 999px; min-height: 56px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 3px solid #F26B1D"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Já comprei: enviar comprovante e briefing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div aria-hidden="true" style="background: #1A1A1A; overflow: hidden; padding: 20px 0">
+    <div class="marq" style="display: flex; width: max-content"><div style="display: flex; align-items: center; gap: 28px; padding-right: 28px"><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">10 posts personalizados</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">R$ 349,90</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Entrega em até 2 dias</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Identidade da sua marca</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Posts que vendem</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Promoção até 12/12</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg></div><div style="display: flex; align-items: center; gap: 28px; padding-right: 28px"><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">10 posts personalizados</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">R$ 349,90</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Entrega em até 2 dias</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Identidade da sua marca</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Posts que vendem</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Promoção até 12/12</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg></div></div>
+  </div>
+
+  <!-- DOR -->
+  <section class="sec" style="position: relative; background: #F3F1EF; padding: 110px 24px; overflow: hidden">
+    <svg aria-hidden="true" class="deco spin" style="right: 6%; top: 70px" width="46" height="46" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><svg aria-hidden="true" class="deco spin" style="right: 12%; top: 150px" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#1A1A1A"></path></svg>
+    <div style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px">
+      <span class="rv" style="align-self: flex-start; display: inline-block; background: #F26B1D; color: #1A1A1A; font-size: clamp(24px, 3vw, 36px); font-weight: 600; padding: 8px 16px">Seu Instagram está</span>
+      <h2 class="rv" style="margin: 0; font-size: clamp(42px, 5.6vw, 72px); font-weight: 900; letter-spacing: -0.03em; line-height: 1">parado ou sem padrão?</h2>
+      <p class="rv" style="margin: 8px 0 0; max-width: 620px; font-size: 18px; line-height: 1.6; font-weight: 500; color: #3A3A3A">Cliente olha o seu perfil antes de comprar. Feed fraco passa insegurança — e a venda vai pro concorrente.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px; margin-top: 40px">
+        <div class="rv card" style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 14px; border-top: 6px solid #F26B1D">
+          <span class="ico" style="width: 48px; height: 48px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Sem tempo pra criar</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Você cuida do negócio inteiro e o Instagram fica pra depois — e o depois nunca chega.</p>
+        </div><div class="rv card" style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 14px; border-top: 6px solid #F26B1D">
+          <span class="ico" style="width: 48px; height: 48px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><path d="M14 17.5h7M17.5 14v7"></path></svg></span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Feed sem padrão</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Cada post de um jeito, cores diferentes, fontes misturadas. A marca não é lembrada.</p>
+        </div><div class="rv card" style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 14px; border-top: 6px solid #F26B1D">
+          <span class="ico" style="width: 48px; height: 48px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M7 15l4-4 3 3 5-6"></path></svg></span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Post bonito que não vende</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Arte sem chamada clara não leva ninguém pro WhatsApp. Post tem que ter objetivo.</p>
+        </div><div class="rv card" style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 14px; border-top: 6px solid #F26B1D">
+          <span class="ico" style="width: 48px; height: 48px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"></path></svg></span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.2">Não sabe o que postar</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">A tela em branco trava. Com o pacote, você recebe os 10 posts prontos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INCLUSO -->
+  <section id="incluso" class="sec" style="position: relative; background: #FFFFFF; padding: 110px 24px; overflow: hidden">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px">
+      <span class="rv" style="align-self: flex-start; display: inline-block; background: #1A1A1A; color: #FFFFFF; font-size: 22px; font-weight: 700; padding: 8px 16px">O que você recebe</span>
+      <h2 class="rv" style="margin: 0; font-size: clamp(42px, 5.6vw, 72px); font-weight: 900; letter-spacing: -0.03em; line-height: 1">tudo o que vem no <span class="sweep" style="background: #F26B1D; padding: 0 12px">pacote</span></h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px; margin-top: 44px">
+        <div class="rv card" style="background: #FFFFFF; border: 3px solid #1A1A1A; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+          <span class="num" style="width: 52px; height: 52px; background: #F26B1D; border: 3px solid #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">01</span>
+          <h3 style="margin: 4px 0 0; font-size: 22px; font-weight: 900; letter-spacing: -0.02em">10 posts exclusivos</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Criados do zero para a sua marca, sem cara de modelo pronto.</p>
+        </div><div class="rv card" style="background: #FFFFFF; border: 3px solid #1A1A1A; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+          <span class="num" style="width: 52px; height: 52px; background: #F26B1D; border: 3px solid #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">02</span>
+          <h3 style="margin: 4px 0 0; font-size: 22px; font-weight: 900; letter-spacing: -0.02em">A identidade da sua marca</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Suas cores, sua logo e suas fontes aplicadas em todos os posts, com padrão de feed profissional.</p>
+        </div><div class="rv card" style="background: #FFFFFF; border: 3px solid #1A1A1A; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+          <span class="num" style="width: 52px; height: 52px; background: #F26B1D; border: 3px solid #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">03</span>
+          <h3 style="margin: 4px 0 0; font-size: 22px; font-weight: 900; letter-spacing: -0.02em">Chamadas que vendem</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Títulos e textos curtos pensados para gerar clique, mensagem e venda.</p>
+        </div><div class="rv card" style="background: #FFFFFF; border: 3px solid #1A1A1A; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+          <span class="num" style="width: 52px; height: 52px; background: #F26B1D; border: 3px solid #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">04</span>
+          <h3 style="margin: 4px 0 0; font-size: 22px; font-weight: 900; letter-spacing: -0.02em">Formato do feed</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Tamanho 1080 × 1440, o formato vertical que ocupa mais espaço na tela do celular.</p>
+        </div><div class="rv card" style="background: #FFFFFF; border: 3px solid #1A1A1A; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+          <span class="num" style="width: 52px; height: 52px; background: #F26B1D; border: 3px solid #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">05</span>
+          <h3 style="margin: 4px 0 0; font-size: 22px; font-weight: 900; letter-spacing: -0.02em">Pronto pra postar</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Você recebe as imagens em alta qualidade, é só baixar e publicar.</p>
+        </div><div class="rv card" style="background: #FFFFFF; border: 3px solid #1A1A1A; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+          <span class="num" style="width: 52px; height: 52px; background: #F26B1D; border: 3px solid #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">06</span>
+          <h3 style="margin: 4px 0 0; font-size: 22px; font-weight: 900; letter-spacing: -0.02em">Entrega em até 2 dias</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A3A3A">Em até 2 dias o seu pacote completo está na sua mão.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXEMPLOS -->
+  <section id="exemplos" class="sec" style="position: relative; background: #1A1A1A; padding: 110px 24px; overflow: hidden">
+    <svg aria-hidden="true" class="deco spin" style="left: 3%; top: 50px" width="40" height="40" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><svg aria-hidden="true" class="deco spin" style="right: 5%; bottom: 60px" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#FFFFFF"></path></svg>
+    <div style="max-width: 1200px; margin: 0 auto">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+        <div class="rv" style="display: flex; flex-direction: column; gap: 10px">
+          <span style="align-self: flex-start; background: #F26B1D; color: #1A1A1A; font-size: 22px; font-weight: 700; padding: 8px 16px">Exemplos do portfólio</span>
+          <h2 style="margin: 0; font-size: clamp(42px, 5.6vw, 72px); font-weight: 900; letter-spacing: -0.03em; line-height: 1; color: #FFFFFF">esse é o padrão</h2>
+        </div>
+        <p class="rv" style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.55; font-weight: 500; color: #E6E6E6">Estes posts são exemplos do meu trabalho. Os seus serão criados do zero, exclusivos para a sua marca, com esse mesmo nível de design.</p>
+      </div>
+      <div class="gal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 18px; margin-top: 44px">
+        <figure class="rv card zoom" style="margin: 0; background: #F26B1D; padding: 8px">
+          <img src="img/post-1.webp" alt="Post sobre fechamento de arquivos em 4 passos" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+        </figure>
+        <figure class="rv card zoom" style="margin: 0; background: #F26B1D; padding: 8px">
+          <img src="img/post-8.webp" alt="Post Como evitar dores de cabeça na hora de imprimir" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+        </figure>
+        <figure class="rv card zoom" style="margin: 0; background: #F26B1D; padding: 8px">
+          <img src="img/post-5.webp" alt="Post O que eu fecho pra você imprimir" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+        </figure>
+        <figure class="rv card zoom" style="margin: 0; background: #F26B1D; padding: 8px">
+          <img src="img/post-6.webp" alt="Post comparativo do fechamento de arquivo" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+        </figure>
+        <figure class="rv card zoom" style="margin: 0; background: #F26B1D; padding: 8px">
+          <img src="img/post-4.webp" alt="Post antes e depois da correção de cores CMYK" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+        </figure>
+        <figure class="rv card zoom" style="margin: 0; background: #F26B1D; padding: 8px">
+          <img src="img/post-7.webp" alt="Post de venda de rótulos e embalagens" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+        </figure>
+        <figure class="rv card zoom" style="margin: 0; background: #F26B1D; padding: 8px">
+          <img src="img/post-2.webp" alt="Post sobre personalizados" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+        </figure>
+        <figure class="rv card zoom" style="margin: 0; background: #F26B1D; padding: 8px">
+          <img src="img/post-3.webp" alt="Post de venda para kits de festa" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+        </figure>
+      </div>
+      <div class="rv" style="display: flex; justify-content: center; margin-top: 52px"><a href="#oferta" class="btn ring-dark" style="background: #F26B1D; color: #1A1A1A; text-decoration: none; font-weight: 900; font-size: 18px; padding: 17px 30px; border-radius: 999px; min-height: 56px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 3px solid #1A1A1A"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Quero posts assim<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="sec" style="position: relative; background: #F26B1D; padding: 110px 24px; overflow: hidden">
+    <svg aria-hidden="true" class="deco spin" style="right: 5%; top: 60px" width="52" height="52" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#FFFFFF"></path></svg><svg aria-hidden="true" class="deco spin" style="right: 11%; top: 140px" width="26" height="26" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#1A1A1A"></path></svg>
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px">
+      <span class="rv" style="align-self: flex-start; display: inline-block; background: #1A1A1A; color: #FFFFFF; font-size: 22px; font-weight: 700; padding: 8px 16px">Como funciona</span>
+      <h2 class="rv" style="margin: 0; font-size: clamp(42px, 5.6vw, 72px); font-weight: 900; letter-spacing: -0.03em; line-height: 1; color: #FFFFFF">simples assim, em 4 passos</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px; margin-top: 44px">
+        <div class="rv card" style="border: 3px solid #1A1A1A; background: #FFF4EC; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+          <span class="num" style="width: 54px; height: 54px; background: #1A1A1A; color: #FFFFFF; font-size: 26px; font-weight: 900; display: flex; align-items: center; justify-content: center">1</span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 800; color: #1A1A1A">Chama no WhatsApp</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #1A1A1A; font-weight: 500">Clica no botão e me manda "quero o pacote".</p>
+        </div><div class="rv card" style="border: 3px solid #1A1A1A; background: #FFF4EC; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+          <span class="num" style="width: 54px; height: 54px; background: #1A1A1A; color: #FFFFFF; font-size: 26px; font-weight: 900; display: flex; align-items: center; justify-content: center">2</span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 800; color: #1A1A1A">Me conta da sua marca</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #1A1A1A; font-weight: 500">Envia logo, cores, produtos, promoções e o que você quer divulgar.</p>
+        </div><div class="rv card" style="border: 3px solid #1A1A1A; background: #FFF4EC; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+          <span class="num" style="width: 54px; height: 54px; background: #1A1A1A; color: #FFFFFF; font-size: 26px; font-weight: 900; display: flex; align-items: center; justify-content: center">3</span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 800; color: #1A1A1A">Eu crio os 10 posts</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #1A1A1A; font-weight: 500">Com a sua identidade e chamadas pensadas pra vender.</p>
+        </div><div class="rv card" style="border: 3px solid #1A1A1A; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+          <span class="num" style="width: 54px; height: 54px; background: #1A1A1A; color: #FFFFFF; font-size: 26px; font-weight: 900; display: flex; align-items: center; justify-content: center">4</span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 800; color: #1A1A1A">Você posta</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #1A1A1A; font-weight: 500">Recebe em até 2 dias, pronto pra publicar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section id="oferta" class="sec" style="position: relative; background: #FFFFFF; padding: 110px 24px; overflow: hidden">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+      <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+        <span class="rv" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; background: #1A1A1A; color: #FFFFFF; font-size: 22px; font-weight: 800; padding: 8px 16px; text-transform: uppercase"><svg aria-hidden="true" class="spark" width="18" height="18" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg> Super promoção · até 12/12/2026</span>
+        <h2 class="rv" style="margin: 0; font-size: clamp(42px, 5.6vw, 72px); font-weight: 900; letter-spacing: -0.03em; line-height: 0.98">seu feed profissional em até 2 dias</h2>
+        <ul class="rv" style="list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px"><li class="check-li" style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 600; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>10 posts personalizados</li><li class="check-li" style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 600; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Identidade visual da sua marca</li><li class="check-li" style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 600; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Textos e chamadas de venda</li><li class="check-li" style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 600; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Formato do feed 1080 × 1440</li><li class="check-li" style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 600; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Imagens prontas pra postar</li><li class="check-li" style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 600; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Entrega em até 2 dias</li><li class="check-li" style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 600; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Até 5 correções por pacote</li></ul>
+      </div>
+      <div class="rv" style="flex: 1 1 400px; min-width: 0">
+        <div class="breath shine" style="background: #F26B1D; border: 3px solid #1A1A1A; box-shadow: 14px 14px 0 #1A1A1A">
+          <div style="background: #1A1A1A; color: #FFFFFF; padding: 16px 20px; font-size: 22px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; text-align: center">Pacote de 10 posts</div>
+          <div class="offer-body" style="padding: 34px 28px 36px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+            <span style="font-size: 20px; font-weight: 700; color: #1A1A1A">tudo isso por apenas</span>
+            <span class="offer-price" style="font-size: 88px; font-weight: 900; letter-spacing: -0.04em; line-height: 0.9; color: #FFFFFF">R$ 349,90</span>
+            <span style="font-size: 16px; font-weight: 700; color: #1A1A1A">menos de R$ 35 por post</span>
+            <span style="display: inline-flex; align-items: center; gap: 10px; background: #FFFFFF; color: #1A1A1A; font-size: 19px; font-weight: 800; padding: 10px 16px; margin-top: 6px">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+              Entrega em até 2 dias
+            </span>
+            <div style="width: 100%; margin-top: 14px; display: flex"><a href="https://mpago.la/1t5JjwX" target="_blank" rel="noopener" class="btn ring" style="background: #1A1A1A; color: #FFFFFF; text-decoration: none; font-weight: 900; font-size: 20px; padding: 20px 34px; border-radius: 999px; min-height: 56px; display: flex; width: 100%; align-items: center; justify-content: center; gap: 10px; border: 3px solid #1A1A1A"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M6 15h4"></path></svg>Comprar agora: R$ 349,90</a></div>
+            <a href="https://wa.me/5541997778452?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20pacote%20de%2010%20posts%20%28R%24%20349%2C90%29%20antes%20de%20comprar%3A" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; color: #1A1A1A; font-size: 15px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Tire suas dúvidas no WhatsApp ANTES de fechar a compra</a>
+            <div style="width: 100%; box-sizing: border-box; display: flex; align-items: flex-start; gap: 10px; background: #1A1A1A; color: #FFFFFF; border: 3px solid #F26B1D; padding: 12px 14px; text-align: left; font-size: 15px; line-height: 1.45; font-weight: 600"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 3L2 20h20L12 3z"></path><path d="M12 10v4M12 17v.01"></path></svg><span><strong style="font-weight: 900; color: #F26B1D">ATENÇÃO: após o pagamento não há devolução.</strong> Tire todas as suas dúvidas no WhatsApp antes de comprar.</span></div>
+            <span style="font-size: 15px; font-weight: 800; color: #1A1A1A">Até 5 correções por pacote</span>
+            <span style="font-size: 14px; font-weight: 600; color: #1A1A1A">Entrega por e-mail, WhatsApp ou link no Drive</span>
+            <span style="font-size: 14px; font-weight: 600; color: #1A1A1A">Versão editável no Canva: valor adicional (exige Canva Pro)</span>
+            <span style="font-size: 14px; font-weight: 600; color: #1A1A1A">Pedido direto no WhatsApp (41) 99777-8452</span>
+          </div>
+        </div>
+        <div class="breath" style="margin-top: 36px; background: #FFFFFF; border: 3px solid #1A1A1A; box-shadow: 14px 14px 0 #1A1A1A">
+          <div style="background: #1A1A1A; color: #FFFFFF; padding: 14px 20px; font-size: 20px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; text-align: center">Combo 3 pacotes · 30 posts</div>
+          <div style="padding: 26px 24px 28px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <span style="font-size: 18px; font-weight: 700; color: #1A1A1A">fechando 3 pacotes, sai tudo por</span>
+            <span style="font-size: 64px; font-weight: 900; letter-spacing: -0.04em; line-height: 0.95; color: #1A1A1A">R$ 399,90</span>
+            <span style="font-size: 16px; font-weight: 700; color: #1A1A1A">30 posts · cerca de R$ 13 por post</span>
+            <div style="width: 100%; margin-top: 10px; display: flex"><a href="https://mpago.la/1cpnc7f" target="_blank" rel="noopener" class="btn ring" style="background: #F26B1D; color: #1A1A1A; text-decoration: none; font-weight: 900; font-size: 19px; padding: 18px 28px; border-radius: 999px; min-height: 56px; display: flex; width: 100%; align-items: center; justify-content: center; gap: 10px; border: 3px solid #1A1A1A"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M6 15h4"></path></svg>Comprar o combo: R$ 399,90</a></div>
+            <a href="https://wa.me/5541997778452?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20combo%20de%2030%20posts%20%28R%24%20399%2C90%29%20antes%20de%20comprar%3A" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; color: #1A1A1A; font-size: 15px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Tire suas dúvidas no WhatsApp ANTES de fechar a compra</a>
+            <div style="width: 100%; box-sizing: border-box; display: flex; align-items: flex-start; gap: 10px; background: #1A1A1A; color: #FFFFFF; border: 3px solid #F26B1D; padding: 12px 14px; text-align: left; font-size: 15px; line-height: 1.45; font-weight: 600"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 3L2 20h20L12 3z"></path><path d="M12 10v4M12 17v.01"></path></svg><span><strong style="font-weight: 900; color: #F26B1D">ATENÇÃO: após o pagamento não há devolução.</strong> Tire todas as suas dúvidas no WhatsApp antes de comprar.</span></div>
+          </div>
+        </div>
+        <p style="margin: 28px 0 0; text-align: center; font-size: 15px; font-weight: 800; color: #1A1A1A">Promoção válida até 12 de dezembro de 2026</p>
+        <div style="margin-top: 20px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+          <span style="font-size: 15px; font-weight: 800; color: #1A1A1A; text-transform: uppercase; letter-spacing: 0.04em">Formas de pagamento</span>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px"><span style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; color: #1A1A1A; border: 2px solid #1A1A1A; padding: 8px 12px; font-size: 15px; font-weight: 800"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"></path></svg>Pix à vista</span><span style="display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; color: #1A1A1A; border: 2px solid #1A1A1A; padding: 8px 12px; font-size: 15px; font-weight: 800"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M6 15h4"></path></svg>Cartão de crédito parcelado</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS UPSELL -->
+  <section id="videos" class="sec" style="position: relative; background: #F26B1D; padding: 110px 24px; overflow: hidden">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+      <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+        <span class="rv" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; background: #1A1A1A; color: #FFFFFF; font-size: 22px; font-weight: 800; padding: 8px 16px; text-transform: uppercase"><svg aria-hidden="true" class="spark" width="18" height="18" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg> Turbine seu pacote</span>
+        <h2 class="rv" style="margin: 0; font-size: clamp(40px, 5.4vw, 68px); font-weight: 900; letter-spacing: -0.03em; line-height: 1; color: #FFFFFF">por mais <span style="background: #1A1A1A; color: #FFFFFF; padding: 0 12px">R$ 199,90</span> leve 6 vídeos prontos</h2>
+        <p class="rv" style="margin: 0; max-width: 520px; font-size: 18px; line-height: 1.55; font-weight: 600; color: #1A1A1A">Vídeos prontos para divulgar as suas vendas no Instagram, seja produto ou serviço. Movimento chama atenção, para a rolagem do feed e leva mais gente pro seu WhatsApp.</p>
+        <ul class="rv" style="list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px"><li style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 700; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>6 vídeos prontos no formato Reels (9:16)</li><li style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 700; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Animações chamativas, com as cores e a identidade da sua marca</li><li style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 700; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Para divulgar produto ou serviço</li><li style="display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 700; color: #1A1A1A"><span style="width: 28px; height: 28px; flex: none; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>Prontos para postar no Instagram</li></ul>
+        <div class="rv" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+          <span style="background: #FFFFFF; color: #1A1A1A; border: 3px solid #1A1A1A; padding: 10px 14px; font-size: 16px; font-weight: 700">10 posts + 6 vídeos: <strong style="font-weight: 900">R$ 549,80</strong></span>
+          <span style="background: #FFFFFF; color: #1A1A1A; border: 3px solid #1A1A1A; padding: 10px 14px; font-size: 16px; font-weight: 700">30 posts + 6 vídeos: <strong style="font-weight: 900">R$ 599,80</strong></span>
+        </div>
+        <p class="rv" style="margin: 4px 0 0; font-size: 22px; font-weight: 900; color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.02em">Não perca essa oportunidade!</p>
+        <div class="rv" style="display: flex"><a href="https://mpago.la/18FqhFo" target="_blank" rel="noopener" class="btn ring" style="background: #1A1A1A; color: #FFFFFF; text-decoration: none; font-weight: 900; font-size: 19px; padding: 18px 30px; border-radius: 999px; min-height: 56px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 3px solid #1A1A1A"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M6 15h4"></path></svg>Comprar os 6 vídeos: R$ 199,90</a></div>
+        <div class="rv" style="display: flex"><a href="https://wa.me/5541997778452?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20os%206%20v%C3%ADdeos%20prontos%20%28R%24%20199%2C90%29%20antes%20de%20comprar%3A" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; color: #1A1A1A; font-size: 15px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Tire suas dúvidas no WhatsApp ANTES de fechar a compra</a>
+            <div style="width: 100%; box-sizing: border-box; display: flex; align-items: flex-start; gap: 10px; background: #1A1A1A; color: #FFFFFF; border: 3px solid #F26B1D; padding: 12px 14px; text-align: left; font-size: 15px; line-height: 1.45; font-weight: 600"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 3L2 20h20L12 3z"></path><path d="M12 10v4M12 17v.01"></path></svg><span><strong style="font-weight: 900; color: #F26B1D">ATENÇÃO: após o pagamento não há devolução.</strong> Tire todas as suas dúvidas no WhatsApp antes de comprar.</span></div></div>
+      </div>
+      <div class="rv" style="flex: 0 1 340px; min-width: 0; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 14px">
+        <div style="width: 100%; max-width: 320px; background: #1A1A1A; border: 3px solid #1A1A1A; box-shadow: 14px 14px 0 #1A1A1A; border-radius: 28px; padding: 10px">
+          <video src="video/reel2-vertical.mp4" autoplay="" muted="" loop="" playsinline="" aria-label="Exemplo de vídeo de divulgação" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 20px; background: #000000"></video>
+        </div>
+        <span style="background: #1A1A1A; color: #FFFFFF; font-size: 15px; font-weight: 700; padding: 6px 12px">Exemplo de vídeo</span>
+      </div>
+    </div>
+    <div style="max-width: 1100px; margin: 80px auto 0; display: flex; flex-direction: column; gap: 22px">
+      <span class="rv" style="align-self: flex-start; background: #1A1A1A; color: #FFFFFF; font-size: 22px; font-weight: 800; padding: 8px 16px; text-transform: uppercase">Veja os vídeos</span>
+      <h3 class="rv" style="margin: 0; font-size: clamp(32px, 4vw, 48px); font-weight: 900; letter-spacing: -0.02em; line-height: 1.05; color: #FFFFFF">exemplos do que você recebe</h3>
+      <p class="rv" style="margin: 0; font-size: 17px; font-weight: 700; color: #1A1A1A">Formato Reels (vertical) para o Instagram</p>
+      <div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 22px">
+          <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+            <div style="background: #1A1A1A; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; padding: 6px">
+              <video src="video/reel1-vertical.mp4#t=1.5" controls="" muted="" loop="" playsinline="" preload="metadata" aria-label="Vídeo de exemplo: Instagram parado?" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #000000"></video>
+            </div>
+            <figcaption style="font-size: 15px; font-weight: 800; color: #1A1A1A">Instagram parado?</figcaption>
+          </figure>
+          <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+            <div style="background: #1A1A1A; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; padding: 6px">
+              <video src="video/reel2-vertical.mp4#t=1.5" controls="" muted="" loop="" playsinline="" preload="metadata" aria-label="Vídeo de exemplo: Para tudo! Promoção" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #000000"></video>
+            </div>
+            <figcaption style="font-size: 15px; font-weight: 800; color: #1A1A1A">Para tudo! Promoção</figcaption>
+          </figure>
+          <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+            <div style="background: #1A1A1A; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; padding: 6px">
+              <video src="video/reel3-vertical.mp4#t=1.5" controls="" muted="" loop="" playsinline="" preload="metadata" aria-label="Vídeo de exemplo: Portfólio em cortes rápidos" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #000000"></video>
+            </div>
+            <figcaption style="font-size: 15px; font-weight: 800; color: #1A1A1A">Portfólio em cortes rápidos</figcaption>
+          </figure>
+      </div>
+      <p class="rv" style="margin: 18px 0 0; font-size: 17px; font-weight: 700; color: #1A1A1A">Versão horizontal para YouTube, Facebook e anúncios</p>
+      <div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 22px">
+          <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+            <div style="background: #1A1A1A; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; padding: 6px">
+              <video src="video/reel1-horizontal.mp4#t=1.5" controls="" muted="" loop="" playsinline="" preload="metadata" aria-label="Vídeo de exemplo: Instagram parado?" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000000"></video>
+            </div>
+            <figcaption style="font-size: 15px; font-weight: 800; color: #1A1A1A">Instagram parado?</figcaption>
+          </figure>
+          <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+            <div style="background: #1A1A1A; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; padding: 6px">
+              <video src="video/reel2-horizontal.mp4#t=1.5" controls="" muted="" loop="" playsinline="" preload="metadata" aria-label="Vídeo de exemplo: Para tudo! Promoção" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000000"></video>
+            </div>
+            <figcaption style="font-size: 15px; font-weight: 800; color: #1A1A1A">Para tudo! Promoção</figcaption>
+          </figure>
+          <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+            <div style="background: #1A1A1A; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; padding: 6px">
+              <video src="video/reel3-horizontal.mp4#t=1.5" controls="" muted="" loop="" playsinline="" preload="metadata" aria-label="Vídeo de exemplo: Portfólio em cortes rápidos" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000000"></video>
+            </div>
+            <figcaption style="font-size: 15px; font-weight: 800; color: #1A1A1A">Portfólio em cortes rápidos</figcaption>
+          </figure>
+      </div>
+      <p class="rv" style="margin: 6px 0 0; font-size: 14px; font-weight: 600; color: #1A1A1A">Os vídeos de exemplo são da própria Pack Design. Os seus são criados com a sua marca, os seus produtos ou serviços.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" style="background: #F3F1EF; padding: 100px 24px">
+    <div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px">
+      <span class="rv" style="align-self: flex-start; display: inline-block; background: #1A1A1A; color: #FFFFFF; font-size: 22px; font-weight: 700; padding: 8px 16px">Dúvidas</span>
+      <h2 class="rv" style="margin: 0 0 30px; font-size: clamp(36px, 4.5vw, 56px); font-weight: 900; letter-spacing: -0.03em; line-height: 1">perguntas frequentes</h2>
+      <div style="display: flex; flex-direction: column; gap: 14px"><div class="rv faq" style="background: #FFFFFF; padding: 24px 26px">
+          <h3 style="margin: 0 0 8px; font-size: 19px; font-weight: 800">O que eu preciso enviar?</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3A3A">Depois do pagamento: o comprovante, o logotipo ou manual da marca, as cores (se tiver), que tipo de posts deseja e as informações do que quer divulgar: produtos, serviços, promoções, contatos. Veja a lista completa em "como funciona a compra".</p>
+        </div><div class="rv faq" style="background: #FFFFFF; padding: 24px 26px">
+          <h3 style="margin: 0 0 8px; font-size: 19px; font-weight: 800">E se eu não tiver logo?</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3A3A">Me chama no WhatsApp e me conta. A gente vê juntos a melhor forma de montar os posts com o que você já tem.</p>
+        </div><div class="rv faq" style="background: #FFFFFF; padding: 24px 26px">
+          <h3 style="margin: 0 0 8px; font-size: 19px; font-weight: 800">Em quanto tempo recebo?</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3A3A">Em até 2 dias depois de você me enviar as informações da sua marca.</p>
+        </div><div class="rv faq" style="background: #FFFFFF; padding: 24px 26px">
+          <h3 style="margin: 0 0 8px; font-size: 19px; font-weight: 800">Em qual formato vêm os posts?</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3A3A">Imagens em alta qualidade no formato do feed do Instagram (1080 × 1440), prontas pra postar, enviadas por e-mail, WhatsApp ou link no Google Drive. Quer a versão editável no Canva? Ela é cobrada à parte e, para editar, você precisa ter Canva Pro, por causa das fontes e dos itens premium do próprio Canva. Informe-se corretamente antes de pedir.</p>
+        </div><div class="rv faq" style="background: #FFFFFF; padding: 24px 26px">
+          <h3 style="margin: 0 0 8px; font-size: 19px; font-weight: 800">Posso pedir ajustes nos posts?</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3A3A">Sim. Cada pacote tem direito a até 5 correções.</p>
+        </div><div class="rv faq" style="background: #FFFFFF; padding: 24px 26px">
+          <h3 style="margin: 0 0 8px; font-size: 19px; font-weight: 800">Como faço o pagamento?</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3A3A">Pix à vista ou cartão de crédito parcelado. Tudo é combinado direto pelo WhatsApp (41) 99777-8452.</p>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="sec" style="position: relative; background: #1A1A1A; padding: 100px 24px; overflow: hidden">
+    <svg aria-hidden="true" class="deco spin" style="left: 8%; top: 60px" width="56" height="56" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><svg aria-hidden="true" class="deco spin" style="right: 9%; bottom: 70px" width="30" height="30" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><svg aria-hidden="true" class="deco spin" style="right: 16%; top: 90px" width="18" height="18" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#FFFFFF"></path></svg>
+    <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
+      <span class="rv" style="display: inline-block; background: #F26B1D; color: #1A1A1A; font-size: 22px; font-weight: 700; padding: 8px 16px">Não é sobre postar, é sobre</span>
+      <h2 class="rv" style="margin: 0; font-size: clamp(48px, 7vw, 96px); font-weight: 900; letter-spacing: -0.04em; line-height: 0.92; color: #FFFFFF">vender mais.</h2>
+      <p class="rv" style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.55; color: #E6E6E6">10 posts personalizados por R$ 349,90 ou 30 posts por R$ 399,90 fechando 3 pacotes, entregues em até 2 dias. Pix à vista ou cartão parcelado. Promoção válida até 12 de dezembro de 2026.</p>
+      <div class="rv" style="display: flex; justify-content: center"><a href="#oferta" class="btn ring-dark" style="background: #F26B1D; color: #1A1A1A; text-decoration: none; font-weight: 900; font-size: 20px; padding: 20px 34px; border-radius: 999px; min-height: 56px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 3px solid #1A1A1A"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Quero meu pacote agora<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE 2 -->
+  <div aria-hidden="true" style="background: #1A1A1A; overflow: hidden; padding: 20px 0; border-top: 3px solid #F26B1D">
+    <div class="marq" style="display: flex; width: max-content"><div style="display: flex; align-items: center; gap: 28px; padding-right: 28px"><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">10 posts personalizados</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">R$ 349,90</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Entrega em até 2 dias</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Identidade da sua marca</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Posts que vendem</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Promoção até 12/12</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg></div><div style="display: flex; align-items: center; gap: 28px; padding-right: 28px"><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">10 posts personalizados</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">R$ 349,90</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Entrega em até 2 dias</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Identidade da sua marca</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Posts que vendem</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg><span style="font-size: 26px; font-weight: 900; color: #FFFFFF; white-space: nowrap">Promoção até 12/12</span><svg aria-hidden="true" class="spark" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#F26B1D"></path></svg></div></div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer style="background: #F26B1D; padding: 48px 24px">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+      <div class="rv" style="display: flex; flex-direction: column; gap: 2px">
+        <span class="logo-small" style="font-size: 24px; font-weight: 900; letter-spacing: 0.06em; color: #1A1A1A">Pack</span>
+          <span class="logo-big" style="font-size: 48px; font-weight: 800; letter-spacing: -0.02em; line-height: 0.95; color: #FFFFFF">Design</span>
+          <span style="background: #1A1A1A; color: #FFFFFF; font-size: 15px; font-weight: 600; padding: 5px 10px; align-self: flex-start">posts para Instagram</span>
+      </div>
+      <div class="rv" style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; font-weight: 600; color: #1A1A1A; align-items: center">
+        <a href="https://wa.me/5541997778452" style="color: #1A1A1A; display: inline-flex; align-items: center; gap: 8px; min-height: 44px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-1.9-1-0.9 0.8c-0.9-0.4-1.6-1.1-2-2l0.8-0.9-1-1.9L9 9.5z"></path></svg>WhatsApp (41) 99777-8452</a>
+        <a href="mailto:naupintora@gmail.com" style="color: #1A1A1A; display: inline-flex; align-items: center; gap: 8px; min-height: 44px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>naupintora@gmail.com</a>
+        <span>© Pack Design</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA FIXA MOBILE -->
+  <div class="mbar" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: #1A1A1A; border-top: 3px solid #F26B1D; padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px)); align-items: center; justify-content: space-between; gap: 12px">
+    <span style="display: flex; flex-direction: column; color: #FFFFFF; line-height: 1.1"><span style="font-size: 13px; font-weight: 600">10 posts por</span><span style="font-size: 26px; font-weight: 900">R$ 349,90</span></span>
+    <a href="#oferta" style="background: #F26B1D; color: #1A1A1A; text-decoration: none; font-weight: 900; font-size: 16px; padding: 14px 20px; border-radius: 999px; min-height: 48px; display: inline-flex; align-items: center">Quero o pacote</a>
+  </div>
+
+</div>
+<script>
+(function(){var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('on')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(el){io.observe(el)});})();
+</script>
+</body>
+</html>
